@@ -7,7 +7,7 @@ permissions: {}
 
 jobs:
   runway-test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
 
     steps:
       - name: Runway API Connection Test
